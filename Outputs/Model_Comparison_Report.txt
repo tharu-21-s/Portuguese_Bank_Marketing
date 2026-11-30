@@ -1,0 +1,47 @@
+
+MODEL COMPARISON REPORT
+=======================
+
+Project: Portuguese Bank Marketing Prediction
+
+Objective:
+To compare different machine learning algorithms and identify
+the most suitable model for predicting customer term-deposit
+subscriptions.
+
+Models Evaluated:
+1. Logistic Regression
+2. Decision Tree
+3. Random Forest
+4. Extra Trees
+5. Gradient Boosting
+
+Evaluation Metrics:
+- Accuracy
+- Precision
+- Recall
+- F1 Score
+- ROC-AUC
+- PR-AUC
+
+Model Performance:
+              Model  Accuracy  Precision  Recall  F1 Score  ROC-AUC  PR-AUC
+  Gradient Boosting    0.8995     0.6506  0.2328    0.3429   0.8093  0.4798
+Logistic Regression    0.8303     0.3591  0.6455    0.4615   0.8002  0.4463
+      Random Forest    0.8938     0.5560  0.2834    0.3754   0.7817  0.4207
+        Extra Trees    0.8808     0.4567  0.3071    0.3673   0.7501  0.3303
+      Decision Tree    0.8463     0.3272  0.3448    0.3358   0.6276  0.1876
+
+Best Performing Model:
+Gradient Boosting
+
+Selection Criteria:
+PR-AUC was used as the primary ranking metric because the
+dataset contains an imbalanced target variable.
+
+Conclusion:
+The Gradient Boosting model achieved the highest PR-AUC
+among the evaluated models on the test dataset.
+
+The final production decision should also consider precision,
+recall, operational costs and the bank's marketing objectives.

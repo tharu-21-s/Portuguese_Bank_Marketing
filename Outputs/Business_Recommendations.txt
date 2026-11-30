@@ -1,0 +1,79 @@
+
+PORTUGUESE BANK MARKETING
+BUSINESS RECOMMENDATIONS REPORT
+================================
+
+PROJECT OBJECTIVE
+-----------------
+To help the bank identify customers who are more likely
+to subscribe to a term deposit using machine learning.
+
+1. Targeted Marketing Campaigns
+
+The bank should use the predictive model to identify
+potential customers before making marketing calls.
+
+This can help reduce unnecessary calls and improve
+marketing campaign efficiency.
+
+2. Focus on Important Customer Attributes
+
+The top five features identified by the model are:
+
+1. nr.employed
+2. euribor3m
+3. month
+4. pdays
+5. cons.conf.idx
+
+The marketing team can study these attributes to understand
+customer patterns and design more relevant campaigns.
+
+3. Prioritize Potential Customers
+
+Customers with higher predicted subscription probabilities
+can be prioritized for marketing follow-ups.
+
+The bank should select a prediction threshold based on
+campaign capacity and the cost of missed opportunities
+versus unnecessary calls.
+
+4. Improve Customer Communication
+
+The bank can use customer information to develop relevant
+marketing messages and explain term-deposit benefits clearly.
+
+5. Monitor Campaign Performance
+
+The bank should regularly monitor:
+- Number of successful subscriptions
+- Customer response rate
+- Precision and recall
+- Marketing cost per successful subscription
+
+6. Responsible Use of Customer Data
+
+Customer information should be handled securely.
+Predictions should support marketing decisions rather
+than automatically determine customer eligibility.
+
+7. Continuous Model Improvement
+
+The model should be retrained and evaluated periodically
+using updated customer and campaign data.
+
+BEST MODEL
+-----------
+Gradient Boosting
+
+The selected model achieved the highest PR-AUC among
+the five evaluated models on the test dataset.
+
+FINAL RECOMMENDATION
+--------------------
+The bank can use this model as a decision-support tool
+to prioritize potential term-deposit customers.
+
+Before production deployment, the bank should validate
+the model using real campaign outcomes and select an
+appropriate prediction threshold.

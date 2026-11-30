@@ -1,0 +1,79 @@
+
+========================================================
+       PORTUGUESE BANK MARKETING PREDICTION
+                 FINAL PROJECT SUMMARY
+========================================================
+
+1. PROJECT OBJECTIVE
+
+To develop a machine learning model that predicts whether
+a customer is likely to subscribe to a bank term deposit.
+
+2. DATASET INFORMATION
+
+Total customer records after cleaning: 41176
+Number of input features: 19
+Target variable: y
+Target classes: Yes and No
+
+3. DATA PREPROCESSING
+
+- Checked missing and unknown values.
+- Identified and removed duplicate records.
+- Applied numerical imputation and standard scaling.
+- Applied one-hot encoding to categorical features.
+- Excluded duration to avoid data leakage.
+- Split data into training and testing sets.
+
+4. MACHINE LEARNING ALGORITHMS
+
+- Logistic Regression
+- Decision Tree
+- Random Forest
+- Extra Trees
+- Gradient Boosting
+
+5. BEST MODEL
+
+Selected model: Gradient Boosting
+
+Selection metric: PR-AUC
+
+              Model  Accuracy  Precision  Recall  F1 Score  ROC-AUC  PR-AUC
+  Gradient Boosting    0.8995     0.6506  0.2328    0.3429   0.8093  0.4798
+Logistic Regression    0.8303     0.3591  0.6455    0.4615   0.8002  0.4463
+      Random Forest    0.8938     0.5560  0.2834    0.3754   0.7817  0.4207
+        Extra Trees    0.8808     0.4567  0.3071    0.3673   0.7501  0.3303
+      Decision Tree    0.8463     0.3272  0.3448    0.3358   0.6276  0.1876
+
+6. TOP FIVE IMPORTANT FEATURES
+
+1. nr.employed
+2. euribor3m
+3. month
+4. pdays
+5. cons.conf.idx
+
+7. PROJECT OUTPUTS
+
+- Model comparison graph
+- Confusion matrix
+- ROC curve
+- Feature importance graph
+- Trained machine learning model
+- Model comparison report
+- Challenges report
+- Business recommendations report
+
+8. CONCLUSION
+
+This project demonstrates how machine learning can support
+bank marketing campaigns by identifying customers who are
+more likely to subscribe to term deposits.
+
+The selected model can be further validated and optimized
+before production deployment.
+
+========================================================
+                    END OF REPORT
+========================================================

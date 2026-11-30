@@ -1,0 +1,134 @@
+
+PORTUGUESE BANK MARKETING
+DATA CHALLENGES AND SOLUTIONS REPORT
+=====================================
+
+1. Missing and Unknown Values
+
+Challenge:
+The dataset contains unknown values that represent unavailable
+customer information.
+
+Observation:
+Total unknown entries identified: 12718
+
+Technique Used:
+Unknown values were examined before deciding how to handle them.
+They were not automatically deleted because they may contain
+useful information.
+
+Reason:
+Deleting unknown records could result in loss of valuable data.
+
+2. Duplicate Records
+
+Challenge:
+Duplicate records can affect the reliability of model training.
+
+Observation:
+Duplicate records identified in the original dataset: 12
+
+Technique Used:
+Duplicate records were removed using drop_duplicates().
+
+Reason:
+This helps prevent repeated observations from influencing
+the model unnecessarily.
+
+3. Imbalanced Target Variable
+
+Challenge:
+The number of customers who did not subscribe is much higher
+than the number who subscribed.
+
+After cleaning:
+No subscriptions: 36537
+Subscriptions: 4639
+Class ratio (no:yes): 7.88:1
+
+Technique Used:
+Class weighting was applied to selected machine learning models.
+
+Reason:
+This helps models pay more attention to the minority class.
+
+4. Categorical Data
+
+Challenge:
+Several customer attributes contain categorical values,
+which machine learning algorithms cannot directly process
+as numerical features.
+
+Technique Used:
+OneHotEncoder was applied to categorical features.
+
+Reason:
+It converts categories into numerical representations
+without assigning an artificial order to them.
+
+5. Feature Scaling
+
+Challenge:
+Numerical features have different measurement ranges.
+
+Technique Used:
+StandardScaler was applied to numerical features.
+
+Reason:
+Scaling helps algorithms such as Logistic Regression
+work effectively with numerical attributes.
+
+6. Data Leakage Through Duration
+
+Challenge:
+The duration attribute represents the length of the
+marketing call. It is only known after the call is completed.
+
+Technique Used:
+The duration feature was excluded from the main predictive model.
+
+Reason:
+The bank needs predictions before contacting customers.
+Using call duration would create unrealistic predictions.
+
+7. Model Evaluation with Imbalanced Data
+
+Challenge:
+Accuracy alone may give a misleading impression of model
+performance when the target classes are imbalanced.
+
+Technique Used:
+Precision, Recall, F1-score, ROC-AUC and PR-AUC were used.
+
+Reason:
+These metrics provide a more complete understanding of
+the model's ability to identify customers who subscribe.
+
+8. Model Selection
+
+Challenge:
+Different machine learning algorithms produce different
+prediction results.
+
+Technique Used:
+Five algorithms were trained and compared using the same
+training and testing datasets.
+
+Best model based on PR-AUC:
+Gradient Boosting
+
+Reason:
+The model with the highest PR-AUC was selected as the
+initial candidate for further production evaluation.
+
+CONCLUSION
+==========
+
+The project addressed important data preparation and
+machine learning challenges through suitable preprocessing,
+feature handling, class weighting and model evaluation.
+
+The selected model can support the bank's marketing team
+in identifying potential term-deposit subscribers.
+Its final deployment should depend on business requirements
+and further validation.
